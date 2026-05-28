@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Olá, eu sou Isabella
 
-<!--
-**isazplj/isazplj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Tenho **16 anos** e estou aprendendo **Python** 🐍
+💡 Gosto muito de aprender coisas novas, criar projetos e evoluir cada dia mais como programadora.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 📚 Atualmente estudando Python
+* 🧠 Sempre buscando aprender mais sobre tecnologia
+* 💻 Interessado em programação e desenvolvimento
+
+
+
+> “Grandes conquistas começam com pequenos passos dados todos os dias.”
+
+## 📫 Contato
+
+Você pode me encontrar aqui no GitHub para acompanhar minha evolução 🚀
